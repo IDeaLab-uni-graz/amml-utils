@@ -3,4 +3,4 @@ nc_py_api==0.31.0
 requests==2.34.2
 torch==2.15.0
 torchvision==0.29.2
-fastparquet==2026.9.0
+fastparquet==2026.11.0
