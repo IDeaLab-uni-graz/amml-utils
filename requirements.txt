@@ -1,4 +1,4 @@
-imageio==2.38.2
+imageio==2.39.0
 nc_py_api==0.31.0
 requests==2.34.2
 torch==2.16.0
